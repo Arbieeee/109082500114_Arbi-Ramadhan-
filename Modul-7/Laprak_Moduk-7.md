@@ -319,7 +319,7 @@ int main() {
 ### Output Unguided 1 :
 
 ##### Output 1
-![Screenshot Output Unguided 1_1](https://github.com/(username github kalian)/(nama repository github kalian)/blob/main/(path folder menyimpan screenshot output)/(nama file screenshot output).png)
+![Screenshot Output Unguided 1_1](https://github.com/Arbieeee/109082500114_Arbi-Ramadhan-/blob/main/Modul-7/Unguided/unguided-1/Output_Unguided-1.png)
 
 ### Penjelasan
 Program ini menggunakan ADT Stack dengan representasi array yang dibagi menjadi tiga file. File ```stack.h``` berisi struct ```Stack``` dengan array ```info``` berukuran 20 dan variabel ```top``` sebagai penanda posisi data paling atas, serta deklarasi fungsi. File ```stack.cpp``` berisi fungsi ```createStack``` untuk membuat stack kosong, ```push``` untuk menambahkan data, ```pop``` untuk mengambil data, ```printInfo``` untuk menampilkan isi stack, dan ```balikStack``` untuk membalik urutan data. Berbeda dengan versi sebelumnya, fungsi ```balikStack``` di sini diimplementasikan secara langsung dengan menukar elemen dari ujung bawah dan ujung atas array menggunakan indeks ```awal``` dan ```akhir```. Pada ```main.cpp```, dilakukan beberapa operasi ```push``` dan ```pop``` hingga menghasilkan isi stack 3 4 2 9 dari bawah ke atas. Saat ditampilkan, urutannya menjadi 9 2 4 3, kemudian setelah menggunakan ```balikStack```, urutannya berubah menjadi 3 4 2 9.
@@ -471,7 +471,7 @@ int main() {
 ### Output Unguided 2 :
 
 ##### Output 1
-![Screenshot Output Unguided 2_1](https://github.com/(username github kalian)/(nama repository github kalian)/blob/main/(path folder menyimpan screenshot output)/(nama file screenshot output).png)
+![Screenshot Output Unguided 2_1](https://github.com/Arbieeee/109082500114_Arbi-Ramadhan-/blob/main/Modul-7/Unguided/unguided-2/Output_Unguided-2.png)
 
 ### Penjelasan
 Program ini mengembangkan ADT Stack sebelumnya dengan menambahkan fungsi ```pushAscending``` yang dideklarasikan pada ```stack.h``` dan diimplementasikan pada ```stack.cpp```. Fungsi ini bertujuan menyisipkan elemen baru ke dalam stack sehingga isi stack tetap terurut secara ascending (dari kecil ke besar). Cara kerjanya adalah dengan menggeser elemen-elemen yang nilainya lebih besar dari data baru ke posisi yang lebih tinggi di dalam array, lalu menempatkan data baru pada posisi yang tepat, dan menambah nilai ```top```. Pada ```main.cpp```, seluruh operasi ```push``` diganti dengan ```pushAscending``` untuk memasukkan angka 3, 4, 8, 2, 3, dan 9. Hasilnya, isi stack dari bawah ke atas menjadi 2 3 3 4 8 9. Saat ditampilkan dari ```top```, urutannya menjadi 9 8 4 3 3 2, kemudian setelah menggunakan ```balikStack```, urutannya berubah menjadi 2 3 3 4 8 9.
@@ -630,7 +630,7 @@ int main() {
 ### Output Unguided 3 :
 
 ##### Output 1
-![Screenshot Output Unguided 3_1](https://github.com/(username github kalian)/(nama repository github kalian)/blob/main/(path folder menyimpan screenshot output)/(nama file screenshot output).png)
+![Screenshot Output Unguided 3_1](https://github.com/Arbieeee/109082500114_Arbi-Ramadhan-/blob/main/Modul-7/Unguided/unguided-3/Output_Unguided-3.png)
 
 ### Penjelasan
 Program ini menambahkan fungsi baru bernama ```getInputStream``` pada ADT Stack untuk membaca input karakter dari pengguna. File ```stack.h``` diperbarui dengan deklarasi fungsi tersebut, dan implementasinya ada di ```stack.cpp``` dengan memanfaatkan library ```<cctype>```. Fungsi ```getInputStream``` membaca karakter satu per satu menggunakan ```cin.get()``` hingga menemukan karakter newline (```\n```). Jika karakter yang dibaca adalah angka (dicek menggunakan ```isdigit```), maka karakter tersebut dikonversi menjadi nilai integer dengan menguranginya dengan karakter '```0```', lalu dimasukkan ke dalam stack menggunakan fungsi ```push```. Pada ```main.cpp```, program memanggil ```getInputStream``` untuk mengisi stack berdasarkan input dari pengguna, kemudian menampilkan isi stack, membaliknya dengan ```balikStack```, dan menampilkannya kembali.
