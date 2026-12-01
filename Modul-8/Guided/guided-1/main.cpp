@@ -1,5 +1,5 @@
 #include <iostream>
-#include "queue-array.h"
+#include "queue.h"
 using namespace std;
 
 int main() {

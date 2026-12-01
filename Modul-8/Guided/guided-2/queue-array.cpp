@@ -107,7 +107,7 @@ void deQueue(queue &Q){
     if(isEmpty(Q) == true){
         cout << "Queue kosong!" << endl;
     } else {
-        cout << "Mengahapus data " << Q.nama[Q.head] << "..." << endl;
+        cout << "Menghapus data " << Q.nama[Q.head] << "..." << endl;
         for(int i = 0; i < Q.tail; i++){
             Q.nama[i] =  Q.nama[i+1];
         }
@@ -124,7 +124,7 @@ void deQueue(queue &Q){
 //     if(isEmpty(Q) == true){
 //         cout << "Queue kosong!" << endl;
 //     } else {
-//         cout << "Mengahapus data " << Q.nama[Q.head] << "..." << endl;
+//         cout << "Menghapus data " << Q.nama[Q.head] << "..." << endl;
 //         Q.head++;
 //         if(Q.head > Q.tail){ //kalo elemennya udh abis (head akan lebih 1 dari tail), maka reset ulang head & tail ke -1
 //             Q.head = -1;
@@ -138,7 +138,7 @@ void deQueue(queue &Q){
 //     if(isEmpty(Q) == true){
 //         cout << "Queue kosong!" << endl;
 //     } else {
-//         cout << "Mengahapus data " << Q.nama[Q.head] << "..." << endl;
+//         cout << "Menghapus data " << Q.nama[Q.head] << "..." << endl;
 //         if(Q.head == Q.tail){ //kalo elemennya tinggal 1, langsungkan saja head & tail nya reset ke -1
 //             Q.head = -1;
 //             Q.tail = -1;
