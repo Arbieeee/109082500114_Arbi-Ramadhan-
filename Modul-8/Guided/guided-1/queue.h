@@ -31,4 +31,4 @@ void printInfo(queue Q);
 int nbList(queue Q);
 void delAll(queue &Q);
 
-#endif   
+#endif
