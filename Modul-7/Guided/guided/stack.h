@@ -23,4 +23,4 @@ struct infotype {
     
         void viewStack(Stack S);
     
-        #endif
+#endif
