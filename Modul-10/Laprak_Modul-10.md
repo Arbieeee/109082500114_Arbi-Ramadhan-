@@ -772,7 +772,7 @@ int main() {
 ### Output Unguided 1 :
 
 ##### Output 1
-![Screenshot Output Unguided 1_1]()
+![Screenshot Output Unguided 1_1](https://github.com/Arbieeee/109082500114_Arbi-Ramadhan-/blob/main/Modul-10/Output/Output_Unguided-1.png)
 
 ### Penjelasan
 Program menggunakan ADT Binary Search Tree (BST) dengan representasi Linked List. File ```bstree.h``` mendefinisikan struct ```Node``` (berisi ```info```, ```left```, ```right```) dan prototipe fungsi. File ```bstree.cpp``` berisi fungsi ```alokasi``` untuk membuat node, ```insertNode``` untuk menyisipkan data secara rekursif (kiri jika lebih kecil, kanan jika lebih besar), ```findNode``` untuk mencari data, dan ```printInorder``` untuk mencetak data secara terurut (Kiri-Root-Kanan). Pada ```main.cpp```, beberapa angka disisipkan ke tree, lalu dicetak menggunakan ```printInorder``` sehingga menghasilkan output berurutan.
@@ -942,13 +942,13 @@ int main() {
 ### Output Unguided 2 :
 
 ##### Output 1
-![Screenshot Output Unguided 2_1]()
+![Screenshot Output Unguided 2_1](https://github.com/Arbieeee/109082500114_Arbi-Ramadhan-/blob/main/Modul-10/Output/Output_Unguided-2.png)
 
 ### Penjelasan
 Program menambahkan tiga fungsi rekursif baru pada ADT BST: ```hitungNode``` untuk menghitung total node, ```hitungTotal``` untuk menjumlahkan seluruh nilai info, dan ```hitungKedalaman``` untuk mencari level terdalam tree. Pada ```main.cpp```, setelah tree dibentuk, ketiga fungsi dipanggil untuk menampilkan jumlah node, total nilai, dan kedalaman maksimal dari pohon.
 
 ### 3. Print tree secara pre-order dan post-order.
-![Screenshot Ilustrasi Tree]()
+![Screenshot Ilustrasi Tree](https://github.com/Arbieeee/109082500114_Arbi-Ramadhan-/blob/main/Modul-10/Output/Gambar_Soal-3.png)
 
 ### a. File bstree.h
 
@@ -1099,7 +1099,7 @@ int main() {
 ### Output Unguided 3 :
 
 ##### Output 1
-![Screenshot Output Unguided 3_1]()
+![Screenshot Output Unguided 3_1](https://github.com/Arbieeee/109082500114_Arbi-Ramadhan-/blob/main/Modul-10/Output/Output_Unguided-3.png)
 
 ### Penjelasan
 Program menambahkan fungsi traversal ```printPreorder``` (Root-Kiri-Kanan) dan ```printPostorder``` (Kiri-Kanan-Root). Pada ```main.cpp```, tree dibentuk dengan urutan penyisipan 6, 4, 7, 2, 5, 1, dan 3. Setelah tree terbentuk, kedua fungsi traversal dipanggil untuk menampilkan urutan kunjungan node sesuai aturan masing-masing metode.
